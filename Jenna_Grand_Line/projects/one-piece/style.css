@@ -1,0 +1,78 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #243448;
+}
+
+header {
+    background-color: #194d75;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #194d75;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.anime-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.anime-images img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.anime-images img:hover {
+    transform: scale(1.05);
+}
+
+.section4 {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f5c451;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #e5ad28;
+}
+
+footer {
+    background-color: #194d75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

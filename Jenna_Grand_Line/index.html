@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jenna's Grand Line: an anime-inspired Digital Media portfolio featuring web design, graphic design, audio, 3D modeling, animation, AI art and UI/UX projects.">
+    <meta name="theme-color" content="#171010">
+    <title>Jenna's Grand Line | Digital Media Portfolio</title>
+
+    <!-- Website styles are in a separate, easy-to-edit CSS file. -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- All interactive features are in one regular JavaScript file. -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- The Back to Top link targets this marker instead of the sticky header. -->
+    <div id="top" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to the main content</a>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 1: NAVIGATION BAR                                    -->
+    <!-- Edit the site name or navigation links here.                 -->
+    <!-- ============================================================ -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Jenna's Grand Line home">
+                <span class="straw-hat" aria-hidden="true"></span>
+                <span>JENNA'S <strong>GRAND LINE</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Open navigation menu">☰</button>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#favorites">Highlights</a>
+                <a href="#projects">My Labs</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#anime-vault">Anime Vault</a>
+                <a href="#about">About Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ======================================================== -->
+        <!-- SECTION 2: HERO / HOME PAGE                              -->
+        <!-- Change the greeting, subtitle and main image here.      -->
+        <!-- ======================================================== -->
+        <section class="hero" id="home">
+            <div class="container hero-layout">
+                <div class="hero-text">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> DIGITAL MEDIA PORTFOLIO <span class="hero-year">2026</span></p>
+                    <p class="hero-intro">Welcome aboard my creative journey.</p>
+                    <h1>EVERY<br>PROJECT IS<br>AN <span>ADVENTURE.</span></h1>
+                    <p class="hero-description">Hey, I'm Jenna! I'm a Software Application Development student who loves anime, gaming and building things with technology. This is my Grand Line of creative projects from Digital Media.</p>
+                    <div class="hero-actions">
+                        <a class="button button-red" href="#projects">EXPLORE MY PROJECTS <span aria-hidden="true">↗</span></a>
+                        <a class="button button-outline" href="#about">MEET THE CREATOR</a>
+                    </div>
+                    <div class="skill-tags" aria-label="Portfolio topics">
+                        <span>HTML + CSS + JS</span><span>GRAPHIC DESIGN</span><span>UI / UX</span><span>ANIMATION</span>
+                    </div>
+                </div>
+
+                <div class="hero-art">
+                    <div class="hero-art-frame">
+                        <img src="assets/luffy-crew.webp" alt="Luffy and the Straw Hat Pirates, from my original anime website">
+                        <div class="hero-art-label">
+                            <small>INSPIRED BY MY FAVORITE ANIME</small>
+                            <strong>THE SPIRIT OF<br>ONE PIECE</strong>
+                            <span>FREEDOM • FRIENDSHIP • CREATIVITY</span>
+                        </div>
+                    </div>
+                    <div class="hero-seal" aria-hidden="true">CREATED<br>BY JENNA<br>★</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="ribbon" aria-label="Creative interests">
+            <span>★ DIGITAL MEDIA &nbsp;&nbsp; ✦ CREATIVE DESIGN &nbsp;&nbsp; ★ ANIME & GAMING &nbsp;&nbsp; ✦ WEB DEVELOPMENT &nbsp;&nbsp; ★ MY CREATIVE ADVENTURE</span>
+        </div>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 3: TWO FEATURED PROJECTS                         -->
+        <!-- These are your two main highlighted pieces.              -->
+        <!-- ======================================================== -->
+        <section class="section featured-section" id="favorites">
+            <div class="container">
+                <div class="section-top"><span>01 / THE HEADLINERS</span><span>PERSONAL FAVORITES</span></div>
+                <div class="section-title-row">
+                    <div><p class="section-pretitle">Some of my favorite work this semester</p><h2>THE <span>HIGHLIGHTS.</span></h2></div>
+                    <p>Two projects that combine my interest in anime with what I learned about design and development.</p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="feature-card feature-anime">
+                        <img src="assets/luffy-freedom.webp" alt="One Piece-themed artwork used in my anime website">
+                        <div class="feature-copy">
+                            <p class="card-label">LAB 07 / HTML + CSS</p>
+                            <h3>MY LOVE<br>FOR ANIME.</h3>
+                            <p>My original anime website about the stories and characters I love, including One Piece.</p>
+                            <a class="button button-cream" href="projects/one-piece/index.html" target="_blank" rel="noopener noreferrer">OPEN ORIGINAL WEBSITE ↗</a>
+                        </div>
+                    </article>
+                    <article class="feature-card feature-vault">
+                        <div class="feature-copy">
+                            <p class="card-label">LAB 12 / FIGMA + UI DESIGN</p>
+                            <h3>ANIME<br>VAULT.</h3>
+                            <p>A mobile watchlist concept with four screens for finding and saving anime.</p>
+                            <a class="button button-cream" href="#anime-vault">EXPLORE THE APP ↗</a>
+                        </div>
+                        <img class="featured-phone" src="assets/figma-home.webp" alt="Anime Vault Home screen">
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 4: ALL HANDS-ON LABS                             -->
+        <!-- Each <article class="project-card"> is one lab.         -->
+        <!-- To add a lab, copy an article and change its details.    -->
+        <!-- data-category is used by the JavaScript filters.         -->
+        <!-- ======================================================== -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-top"><span>02 / THE COMPLETE JOURNEY</span><span>HANDS-ON LAB COLLECTION</span></div>
+                <div class="section-title-row">
+                    <div><p class="section-pretitle">All the different things I created</p><h2>THE <span>PROJECT LOG.</span></h2></div>
+                    <p>From a research timeline to photo editing, web design, 3D modeling and interactive prototypes.</p>
+                </div>
+
+                <!-- Click a category to filter the lab cards. -->
+                <div class="filters" role="group" aria-label="Filter project cards">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">ALL PROJECTS (10)</button>
+                    <button class="filter-button" type="button" data-filter="art" aria-pressed="false">ART + DESIGN</button>
+                    <button class="filter-button" type="button" data-filter="web" aria-pressed="false">WEB + UX</button>
+                    <button class="filter-button" type="button" data-filter="motion" aria-pressed="false">AUDIO + MOTION</button>
+                    <button class="filter-button" type="button" data-filter="data" aria-pressed="false">DATA + RESEARCH</button>
+                </div>
+                <p class="filter-status" id="filterStatus" aria-live="polite">Showing all 10 projects</p>
+
+                <div class="project-grid">
+                    <!-- LAB 01: Digital Media Timeline -->
+                    <article class="project-card" data-category="data">
+                        <button class="project-preview open-image" type="button" data-image="assets/timeline-ai.webp" data-title="Lab 1: Evolution of Digital Media" aria-label="Enlarge digital media timeline preview">
+                            <img src="assets/timeline-ai.webp" alt="Timeline project image about generative AI" loading="lazy"><span class="project-number">01</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 01 • RESEARCH</p><h3>Evolution of Digital Media</h3>
+                            <p>A PowerPoint timeline about how computers, the internet, social media and generative AI changed digital communication.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How digital media has evolved over time.</p>
+                            <div class="project-footer"><span>PowerPoint</span><a href="downloads/Digital_Media_Timeline.pdf" target="_blank" rel="noopener noreferrer">VIEW SLIDES ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 02: Moonlight Matsuri poster -->
+                    <article class="project-card" data-category="art">
+                        <button class="project-preview open-image" type="button" data-image="assets/matsuri.webp" data-title="Lab 2: Moonlight Matsuri" aria-label="Enlarge Moonlight Matsuri poster">
+                            <img src="assets/matsuri.webp" alt="Purple Moonlight Matsuri festival poster with cherry blossoms and paper lanterns" loading="lazy"><span class="project-number">02</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 02 • GRAPHIC DESIGN</p><h3>Moonlight Matsuri</h3>
+                            <p>A Japanese festival-themed poster with a purple background, cherry blossoms, lanterns and a warm orange moon.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How to balance colors, text and images in an event design.</p>
+                            <div class="project-footer"><span>Poster Design</span><a href="#gallery">SEE IN GALLERY ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 03: Photo editing and comparison -->
+                    <article class="project-card" data-category="art">
+                        <button class="project-preview open-image" type="button" data-image="assets/cosplay-comparison.webp" data-title="Lab 3: Cosplay Photo Before and After" aria-label="Enlarge cosplay before and after comparison">
+                            <img src="assets/cosplay-comparison.webp" alt="Side-by-side before and after images of four anime cosplayers" loading="lazy"><span class="project-number">03</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 03 • PHOTO EDITING</p><h3>Cosplay Photo Edit</h3>
+                            <p>An edited cosplay photo with a side-by-side comparison to show the changes from the original image.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How image editing changes how a photo is presented.</p>
+                            <div class="project-footer"><span>Photo Editing</span><a href="#gallery">BEFORE + AFTER ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 06: Audacity audio player. The MP3 is local in assets/. -->
+                    <article class="project-card" data-category="motion">
+                        <div class="project-preview audio-preview"><span class="project-number">06</span><div class="audio-icon" aria-hidden="true">♫</div><p>AUDIO LAB</p><div class="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                        <div class="project-content"><p class="project-type">LAB 06 • AUDIO</p><h3>Working with Audio</h3>
+                            <p>A short audio project created in Audacity, exported as an MP3 so it can be played directly here.</p>
+                            <div class="audio-player"><label for="labAudio">LISTEN TO MY AUDIO</label><audio id="labAudio" controls preload="none"><source src="assets/lab6-audio.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio></div>
+                            <p class="takeaway"><strong>What I learned</strong> How to create, edit and export an audio file.</p>
+                            <div class="project-footer"><span>Audacity</span><a href="assets/lab6-audio.mp3" download>DOWNLOAD MP3 ↓</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 07: Original anime HTML and CSS website -->
+                    <article class="project-card" data-category="web">
+                        <button class="project-preview open-image" type="button" data-image="assets/luffy-freedom.webp" data-title="Lab 7: My Love for Anime" aria-label="Enlarge artwork from original anime website">
+                            <img src="assets/luffy-freedom.webp" alt="Artwork of Luffy wearing a straw hat with the word Freedom" loading="lazy"><span class="project-number">07</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 07 • WEB DESIGN</p><h3>My Love for Anime</h3>
+                            <p>My original HTML and CSS anime site explaining what anime means to me and why One Piece is my favorite.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How to structure and style webpages using HTML and CSS.</p>
+                            <div class="project-footer"><span>HTML + CSS</span><a href="projects/one-piece/index.html" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 08: Blender 3D coffee mug -->
+                    <article class="project-card" data-category="art">
+                        <button class="project-preview open-image" type="button" data-image="assets/mug.webp" data-title="Lab 8: Blender Coffee Mug" aria-label="Enlarge Blender mug render">
+                            <img src="assets/mug.webp" alt="Teal coffee mug and saucer created in Blender" loading="lazy"><span class="project-number">08</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 08 • 3D DESIGN</p><h3>Coffee Mug in Blender</h3>
+                            <p>A teal 3D coffee mug and saucer modeled with different shapes, materials and lighting.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How to model, light and render a basic 3D object.</p>
+                            <div class="project-footer"><span>Blender</span><a href="downloads/Coffee_Mug_Blender.blend" download>BLENDER FILE ↓</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 09: After Effects LEVEL UP! animation -->
+                    <article class="project-card" data-category="motion">
+                        <a class="project-preview" href="#animation"><img src="assets/levelup.webp" alt="LEVEL UP animation title design" loading="lazy"><span class="project-number">09</span></a>
+                        <div class="project-content"><p class="project-type">LAB 09 • MOTION GRAPHICS</p><h3>LEVEL UP! Animation</h3>
+                            <p>A gaming-inspired motion graphic using text animation, rotation, opacity and keyframes.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How motion and timing make simple graphics more interesting.</p>
+                            <div class="project-footer"><span>After Effects</span><a href="#animation">WATCH VIDEO ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 10: Tableau dashboard -->
+                    <article class="project-card" data-category="data">
+                        <button class="project-preview open-image" type="button" data-image="assets/tableau.webp" data-title="Lab 10: Superstore Dashboard" aria-label="Enlarge Tableau dashboard preview">
+                            <img src="assets/tableau.webp" alt="Superstore sales chart dashboard created in Tableau" loading="lazy"><span class="project-number">10</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 10 • DATA VISUALIZATION</p><h3>Superstore Sales Trends</h3>
+                            <p>A dashboard using charts to compare sales categories and trends over time.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How charts help people quickly understand a dataset.</p>
+                            <div class="project-footer"><span>Tableau</span><a href="downloads/Superstore_Dashboard.pdf" target="_blank" rel="noopener noreferrer">VIEW DASHBOARD ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 11: Three AI image generation prompts -->
+                    <article class="project-card" data-category="art">
+                        <button class="project-preview open-image" type="button" data-image="assets/city.webp" data-title="Lab 11: Futuristic City" aria-label="Enlarge AI city image">
+                            <img src="assets/city.webp" alt="AI-generated futuristic anime city with pink and blue neon lights" loading="lazy"><span class="project-number">11</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 11 • AI IMAGE GENERATION</p><h3>Three Imagined Worlds</h3>
+                            <p>Three prompts turned into a futuristic city, an enchanted forest and a cozy gaming bedroom.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How detailed prompts affect AI images and why ethical questions matter.</p>
+                            <div class="project-footer"><span>AI Image Generation</span><a href="#gallery">VIEW ALL THREE ↗</a></div>
+                        </div>
+                    </article>
+
+                    <!-- LAB 12: Figma Anime Vault app -->
+                    <article class="project-card" data-category="web">
+                        <button class="project-preview open-image" type="button" data-image="assets/figma-home.webp" data-title="Lab 12: Anime Vault Home Screen" aria-label="Enlarge Anime Vault home screen">
+                            <img src="assets/figma-home.webp" alt="Anime Vault mobile app home screen" loading="lazy"><span class="project-number">12</span>
+                        </button>
+                        <div class="project-content"><p class="project-type">LAB 12 • UI + UX DESIGN</p><h3>Anime Vault Prototype</h3>
+                            <p>Four Figma app screens for discovering shows, reading details and keeping a personal anime list.</p>
+                            <p class="takeaway"><strong>What I learned</strong> How consistent layouts and navigation improve a user experience.</p>
+                            <div class="project-footer"><span>Figma</span><a href="#anime-vault">TRY WALKTHROUGH ↗</a></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 5: IMAGE GALLERY                                 -->
+        <!-- Gallery buttons use class open-image to launch a popup.  -->
+        <!-- ======================================================== -->
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-top"><span>03 / THE VISUAL ARCHIVE</span><span>CLICK ANY IMAGE TO ENLARGE</span></div>
+                <div class="section-title-row">
+                    <div><p class="section-pretitle">Artwork, screenshots and creative experiments</p><h2>THE <span>GALLERY.</span></h2></div>
+                    <p>Some of my favorite images from the course, including all three AI image generations.</p>
+                </div>
+                <div class="gallery-grid">
+                    <button type="button" class="gallery-image open-image" data-image="assets/matsuri.webp" data-title="Moonlight Matsuri Poster"><img src="assets/matsuri.webp" alt="Moonlight Matsuri event poster" loading="lazy"><span>Moonlight Matsuri <small>Graphic Design</small></span></button>
+                    <button type="button" class="gallery-image open-image" data-image="assets/cosplay-comparison.webp" data-title="Cosplay Photo Before and After"><img src="assets/cosplay-comparison.webp" alt="Photo editing before and after" loading="lazy"><span>Cosplay Edit <small>Photo Editing</small></span></button>
+                    <button type="button" class="gallery-image open-image" data-image="assets/mug.webp" data-title="3D Coffee Mug"><img src="assets/mug.webp" alt="Teal coffee mug Blender render" loading="lazy"><span>Coffee Mug <small>Blender</small></span></button>
+                    <button type="button" class="gallery-image open-image" data-image="assets/city.webp" data-title="Futuristic Cyberpunk City"><img src="assets/city.webp" alt="Neon futuristic anime city" loading="lazy"><span>Futuristic City <small>AI Image Generation</small></span></button>
+                    <button type="button" class="gallery-image open-image" data-image="assets/forest.webp" data-title="Magical Forest"><img src="assets/forest.webp" alt="Magical forest with glowing mushrooms and a waterfall" loading="lazy"><span>Magical Forest <small>AI Image Generation</small></span></button>
+                    <button type="button" class="gallery-image open-image" data-image="assets/gaming.webp" data-title="Cozy Gaming Room"><img src="assets/gaming.webp" alt="Cozy bedroom with gaming PC and purple lights" loading="lazy"><span>Gaming Room <small>AI Image Generation</small></span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 6: ANIME VAULT SCREEN WALKTHROUGH                -->
+        <!-- JavaScript swaps the screenshots when buttons are used. -->
+        <!-- This works even if Figma has a WebGL browser error.      -->
+        <!-- ======================================================== -->
+        <section class="section vault-section" id="anime-vault">
+            <div class="container">
+                <div class="section-top"><span>04 / THE APP PROTOTYPE</span><span>HANDS-ON LAB 12</span></div>
+                <div class="vault-grid">
+                    <div class="vault-copy">
+                        <p class="section-pretitle">Designed in Figma, explored right here</p>
+                        <h2>ANIME <span>VAULT.</span></h2>
+                        <p>Anime Vault is my app idea for discovering shows and saving the ones I want to watch. Explore its four screens below without needing a Figma account.</p>
+                        <p class="vault-count" id="vaultCount">01 / 04 • HOME</p>
+                        <h3 id="vaultHeading">Home</h3>
+                        <p class="vault-description" id="vaultDescription">Start on the home screen to discover anime, open a featured show or visit your saved list.</p>
+                        <div class="vault-actions" id="vaultActions">
+                            <!-- JavaScript adds the current screen's navigation buttons here. -->
+                        </div>
+                        <div class="figma-link-box">
+                            <strong>View the original design</strong>
+                            <p>This is a screenshot-based demo. The original Figma project contains the editable screens and prototype.</p>
+                            <a href="https://www.figma.com/design/AjxL73HNMbJl0blT9cIIXv/Anime-Vault-App-Prototype?node-id=0-1" target="_blank" rel="noopener noreferrer">OPEN FIGMA PROJECT ↗</a>
+                            <small>If Chrome shows a WebGL error, try Safari.</small>
+                        </div>
+                    </div>
+                    <div class="vault-visual">
+                        <div class="phone-mockup"><img id="vaultImage" src="assets/figma-home.webp" alt="Anime Vault Home screen"></div>
+                        <div class="vault-tabs" role="group" aria-label="Choose which app screen to show">
+                            <button type="button" class="vault-tab active" data-screen="home" aria-pressed="true">Home</button>
+                            <button type="button" class="vault-tab" data-screen="discover" aria-pressed="false">Discover</button>
+                            <button type="button" class="vault-tab" data-screen="details" aria-pressed="false">Details</button>
+                            <button type="button" class="vault-tab" data-screen="list" aria-pressed="false">My List</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 7: AFTER EFFECTS VIDEO                           -->
+        <!-- Replace the MP4 source to show a different animation.    -->
+        <!-- ======================================================== -->
+        <section class="section animation-section" id="animation">
+            <div class="container">
+                <div class="section-top"><span>05 / MOVING PIXELS</span><span>HANDS-ON LAB 09</span></div>
+                <div class="animation-grid">
+                    <div>
+                        <p class="section-pretitle">A little motion goes a long way</p>
+                        <h2>LEVEL <span>UP!</span></h2>
+                        <p>For my After Effects lab, I created a short gaming-inspired text animation using keyframes, rotation, scale, opacity and easing.</p>
+                        <div class="skill-tags"><span>KEYFRAMES</span><span>OPACITY</span><span>ANIMATION</span></div>
+                    </div>
+                    <video controls playsinline preload="metadata" poster="assets/levelup.webp" aria-label="Gaming-inspired LEVEL UP animation"><source src="assets/level-up.mp4" type="video/mp4">Your browser does not support video playback.</video>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================== -->
+        <!-- SECTION 8: ABOUT ME                                      -->
+        <!-- Update the biography and what you learned here.         -->
+        <!-- ======================================================== -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-top"><span>06 / THE CREATOR</span><span>ABOUT ME</span></div>
+                <div class="about-grid">
+                    <div>
+                        <p class="section-pretitle">The person behind the projects</p>
+                        <h2>HI, I'M <span>JENNA.</span></h2>
+                        <p>I'm a Software Application Development student at the University of Cincinnati. I've always liked anime and gaming, and I enjoy bringing those interests into my work.</p>
+                        <p>Digital Media gave me the chance to try photo editing, graphic design, audio, animation, 3D modeling, data visualization, AI image generation and interactive app prototypes.</p>
+                        <p>My favorite part was finding new ways to combine creativity and technology. This portfolio is one more example of that.</p>
+                    </div>
+                    <aside class="learning-card" aria-label="Three skills I developed">
+                        <p class="card-label">WHAT I'M TAKING WITH ME</p>
+                        <div><b>01</b><p><strong>Creative confidence</strong><br>Trying new tools and ideas.</p></div>
+                        <div><b>02</b><p><strong>Better design choices</strong><br>Making projects clear and easy to use.</p></div>
+                        <div><b>03</b><p><strong>Technical experience</strong><br>Bringing websites and digital content to life.</p></div>
+                        <blockquote>“I want my work to feel like me.”</blockquote>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 9: FOOTER                                            -->
+    <!-- ============================================================ -->
+    <footer class="site-footer">
+        <div class="container footer-main"><a class="brand" href="#home">JENNA'S <strong>GRAND LINE</strong></a><p>Creativity, adventure and a love for anime.</p><a href="#top">BACK TO TOP ↑</a></div>
+        <div class="container footer-note"><span>JENNA KRAFT • DIGITAL MEDIA • 2026</span><span>ONE PIECE IMAGERY IS USED FOR A CLASS PORTFOLIO AND BELONGS TO ITS RESPECTIVE RIGHTSHOLDERS.</span></div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- SECTION 10: IMAGE VIEWER POPUP                               -->
+    <!-- JavaScript opens this dialog when a gallery image is clicked. -->
+    <!-- ============================================================ -->
+    <dialog class="image-dialog" id="imageDialog" aria-labelledby="dialogTitle">
+        <button type="button" class="dialog-close" id="dialogClose" aria-label="Close image">×</button>
+        <img id="dialogImage" src="assets/matsuri.webp" alt="Expanded portfolio image">
+        <div class="dialog-bottom"><strong id="dialogTitle">Image preview</strong><div><button type="button" id="prevImage" aria-label="Previous image">←</button><button type="button" id="nextImage" aria-label="Next image">→</button></div></div>
+    </dialog>
+</body>
+</html>
